@@ -8,6 +8,11 @@ Everything is published as GitHub release assets. Open the Releases page and pic
 
 | Release tag | Asset | What it is | Licence of the binary |
 |---|---|---|---|
+| `cam-sim-1.9.0` | `toolcrib_cam_sim-1.9.0-cp311-cp311-macosx_10_14_x86_64.whl` | Fast CAM simulation engine (engine ABI 10) with the in-process stock engine and its own portable maths (macOS Intel; built from the same source, but ToolCrib keeps CAM off on Intel Macs until its toolpaths are proven the same as on Windows) | ToolCrib proprietary; includes pybind11 (BSD-3-Clause) and fdlibm maths (Sun, permissive notice) |
+| `cam-sim-1.9.0` | `toolcrib_cam_sim-1.9.0-cp311-cp311-macosx_11_0_arm64.whl` | Fast CAM simulation engine (engine ABI 10) with the in-process stock engine and its own portable maths: the same stock to the last bit on every computer (macOS Apple silicon) | ToolCrib proprietary; includes pybind11 (BSD-3-Clause) and fdlibm maths (Sun, permissive notice) |
+| `cam-sim-1.9.0` | `toolcrib_cam_sim-1.9.0-cp311-cp311-manylinux_2_28_aarch64.whl` | Fast CAM simulation engine (engine ABI 10) with the in-process stock engine and its own portable maths: the same stock to the last bit on every computer (Linux ARM64) | ToolCrib proprietary; includes pybind11 (BSD-3-Clause) and fdlibm maths (Sun, permissive notice) |
+| `cam-sim-1.9.0` | `toolcrib_cam_sim-1.9.0-cp311-cp311-manylinux_2_28_x86_64.whl` | Fast CAM simulation engine (engine ABI 10) with the in-process stock engine and its own portable maths: the same stock to the last bit on every computer (Linux x86_64) | ToolCrib proprietary; includes pybind11 (BSD-3-Clause) and fdlibm maths (Sun, permissive notice) |
+| `cam-sim-1.9.0` | `toolcrib_cam_sim-1.9.0-cp311-cp311-win_amd64.whl` | Fast CAM simulation engine (engine ABI 10) with the in-process stock engine and its own portable maths: the same stock to the last bit on every computer (Windows x64) | ToolCrib proprietary; includes pybind11 (BSD-3-Clause) and fdlibm maths (Sun, permissive notice) |
 | `cam-post-js-1.2.2` | `toolcrib_post_js-1.2.2-cp311-cp311-macosx_10_14_x86_64.whl` | Sandboxed JavaScript engine for post-processor code sections; its memory cap is counted the same on every computer (macOS Intel) | ToolCrib proprietary binding; includes QuickJS-NG 0.18.0 (MIT) |
 | `cam-sim-1.8.1` | `toolcrib_cam_sim-1.8.1-cp311-cp311-macosx_10_14_x86_64.whl` | Fast CAM simulation engine (engine ABI 9) with its own portable maths: the same stock to the last bit on every computer (macOS Intel) | ToolCrib proprietary; includes pybind11 (BSD-3-Clause) and fdlibm maths (Sun, permissive notice) |
 | `cam-post-js-1.2.2` | `toolcrib_post_js-1.2.2-cp311-cp311-macosx_11_0_arm64.whl` | Sandboxed JavaScript engine for post-processor code sections; its memory cap is counted the same on every computer (macOS Apple silicon) | ToolCrib proprietary binding; includes QuickJS-NG 0.18.0 (MIT) |
@@ -44,6 +49,11 @@ sha256sum -c SHA256SUMS.txt
 
 | Asset | Size (bytes) | SHA-256 |
 |---|---|---|
+| `toolcrib_cam_sim-1.9.0-cp311-cp311-macosx_10_14_x86_64.whl` | 243566 | `8d45af2ee3e1f7ae26ad124e349252d15694085a27d35863a9592abc35d76192` |
+| `toolcrib_cam_sim-1.9.0-cp311-cp311-macosx_11_0_arm64.whl` | 220089 | `c3dc0b462483c3414cab0cbd590e17aa8a3e37e26633968991fa35c48cae1521` |
+| `toolcrib_cam_sim-1.9.0-cp311-cp311-manylinux_2_28_aarch64.whl` | 243966 | `cede123a49dd9d042ee914e12e92b8f261e7bf5241a2648586f1c4b1d2b516cb` |
+| `toolcrib_cam_sim-1.9.0-cp311-cp311-manylinux_2_28_x86_64.whl` | 263395 | `cf7c08f32386d5de47c2210a9f2f41ae9cd6d973d4fdfe59be3f572f4f0eae39` |
+| `toolcrib_cam_sim-1.9.0-cp311-cp311-win_amd64.whl` | 230622 | `46d92829ab57ab6d322b6c24630dd8c4c3dcf8bae0aed283be505b539e2d37c2` |
 | `toolcrib_post_js-1.2.2-cp311-cp311-macosx_10_14_x86_64.whl` | 428620 | `3df242f6867b6868fa01e5c7c43fd971a2e5a8869b4b8666bbb555bdbaea3b82` |
 | `toolcrib_cam_sim-1.8.1-cp311-cp311-macosx_10_14_x86_64.whl` | 213223 | `fcda674e4593cd5d016bf5c91ec026ede6466ba9afd541fe9e6a5e3b4c8c48f3` |
 | `toolcrib_post_js-1.2.2-cp311-cp311-macosx_11_0_arm64.whl` | 389952 | `09193c9560468db87c391354a3e7056302d59b7ea2c038b7c70c1116d86300a2` |
